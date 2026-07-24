@@ -1,5 +1,4 @@
-function userDetails(){
-console.log("User Name is : Karan")
-console.log("User Age is : 23")
-  
+function userDetails(username , userage){
+  console.log(`User Name is ${username} and ${userage}`)
 }
+userDetails("Karan" , 24)
