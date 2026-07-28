@@ -1,4 +1,5 @@
-function userDetails(username , userage){
-  console.log(`User Name is ${username} and ${userage}`)
+class Tester3Branch {
+  constructor(){
+    console.log("Tester3 Branch")
+  }
 }
-userDetails("Karan" , 24)
