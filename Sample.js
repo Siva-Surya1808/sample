@@ -1,1 +1,5 @@
-console.log("Sample.js edit by main")
+class  BranchTester3{
+  constructor(parameters) {
+    console.log("Branch Tester3")
+  }
+}
